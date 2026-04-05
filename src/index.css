@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #5E4075;
+  --primary-dark: #4B335E;
+  --secondary: #977DB3;
+  --accent: #7A5C94;
+  --background: #F8F9ED;
+  --surface: #FFFFFF;
+}
+
+body {
+  background-color: var(--background);
+  color: #1e293b;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom transitions for brand colors */
+.bg-primary { background-color: var(--primary) !important; }
+.bg-brand-800 { background-color: var(--primary-dark) !important; }
+.text-secondary { color: var(--secondary) !important; }
+.border-secondary { border-color: var(--secondary) !important; }
+.from-brand-700 { --tw-gradient-from: var(--primary) !important; }
+.to-primary { --tw-gradient-to: var(--primary) !important; }
+
